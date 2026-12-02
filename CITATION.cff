@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying reproducibility materials when using the code or derived outputs."
+title: "Reproducibility materials for Cellular and histological compartment distribution of ACKR3 transcripts in colorectal cancer"
+type: dataset
+authors:
+  - given-names: Pan
+    family-names: Sun
+    affiliation: "Department of Geriatrics, The Affiliated Hospital of Guizhou Medical University, Guiyang, Guizhou, China"
+  - given-names: Jinglin
+    family-names: Wang
+    affiliation: "Department of Geriatrics, The Affiliated Hospital of Guizhou Medical University, Guiyang, Guizhou, China / Department of Digestive Disease, Guizhou Provincial People's Hospital, Guiyang, Guizhou, China"
+  - given-names: Wei
+    family-names: Zhu
+    affiliation: "Department of Geriatrics, The Affiliated Hospital of Guizhou Medical University, Guiyang, Guizhou, China"
+  - given-names: Yan
+    family-names: Zhang
+    affiliation: "Department of Geriatrics, The Affiliated Hospital of Guizhou Medical University, Guiyang, Guizhou, China"
+  - given-names: Yao
+    family-names: Tang
+    affiliation: "Department of Geriatrics, The Affiliated Hospital of Guizhou Medical University, Guiyang, Guizhou, China"
+  - given-names: Juan
+    family-names: Yang
+    affiliation: "Department of Geriatrics, The Affiliated Hospital of Guizhou Medical University, Guiyang, Guizhou, China"
+    orcid: "https://orcid.org/0009-0001-2081-6950"
+version: 1.0.0
+date-released: 2026-12-02
+doi: "10.5281/zenodo.24736163"
+repository-code: "https://github.com/wangjinglin0905-gif/ackr3-crc-compartments"
